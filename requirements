@@ -1,0 +1,9 @@
+# Build tools for generating MSI / EXE packages
+cx-Freeze>=7.0.0
+pyinstaller>=6.0.0
+
+# Windows disk management & HTTP utilities
+pywin32>=306
+WMI>=1.5.1
+psutil>=5.9.0
+requests>=2.31.0
