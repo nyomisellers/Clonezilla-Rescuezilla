@@ -1,0 +1,22 @@
+# Security Policy
+
+## Supported Versions
+
+| Version | Supported          |
+| ------- | ------------------ |
+| 3.3.5-7.x   | :white_check_mark: |
+| < 3.3.5-7   | :x:                |
+
+## Security Architecture & Enterprise Compliance
+
+* **Zero Telemetry / Offline Execution:** No data leaves the host machine. Safe for isolated corporate networks, lab environments, and offline imaging stations.
+* **Human-Readable Source:** All Windows (`.ps1`) and Linux (`.sh`) preparation scripts are stored in plain text for straightforward security review before deployment.
+* **Privilege Scope:** Administrative/root access is required strictly for low-level volume inspection, filesystem readiness checks, and pre-imaging disk preparation.
+* **Release Integrity:** Verify `.msi` installer SHA256 checksums in the **Releases** section prior to installation.
+
+## Reporting a Vulnerability
+
+To report a potential security issue:
+1. Submit a private report via the **Security → Advisories** tab in this repository.
+2. Describe the affected script, OS environment, and reproduction steps.
+3. You will receive an acknowledgment within 48 hours.
